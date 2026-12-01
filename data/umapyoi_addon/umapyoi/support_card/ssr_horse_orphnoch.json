@@ -13,6 +13,13 @@
     {
       "level": 3,
       "support": "umapyoi:guts_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:ssr_horse_orphnoch"
+      }
     }
   ]
 }

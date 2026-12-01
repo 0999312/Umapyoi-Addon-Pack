@@ -1,0 +1,20 @@
+{
+    "type": "buff",
+    "action_point": 600,
+    "level": 1,
+    "required_wisdom": 9,
+    "actions": [
+        {
+            "type": "umapyoi:effect_to_self",
+            "effect": "minecraft:speed",
+            "duration": 400,
+            "amplifier": 1
+        },
+        {
+            "type": "umapyoi:effect_to_self",
+            "effect": "minecraft:strength",
+            "duration": 200,
+            "amplifier": 0
+        }
+    ]
+}

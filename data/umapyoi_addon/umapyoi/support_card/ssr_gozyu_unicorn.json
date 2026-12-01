@@ -1,6 +1,6 @@
 {
   "type": "wisdom",
-  "max_damage": 4,
+  "max_damage": 1,
   "ranking": "ssr",
   "supporters": [
     "umapyoi_addon:gozyu_unicorn"
@@ -12,7 +12,14 @@
     },
     {
       "level": 3,
-      "support": "umapyoi:actionpoint_support"
+      "support": "umapyoi:memory_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:ssr_gozyu_unicorn"
+      }
     }
   ]
 }

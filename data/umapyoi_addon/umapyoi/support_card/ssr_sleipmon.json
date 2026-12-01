@@ -17,6 +17,13 @@
     {
       "level": 3,
       "support": "umapyoi:actionpoint_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:ssr_sleipmon"
+      }
     }
   ]
 }

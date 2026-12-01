@@ -1,7 +1,7 @@
 {
   "type": "strength",
   "max_damage": 4,
-  "ranking": "ssr",
+  "ranking": "easter_egg",
   "supporters": [
     "umapyoi_addon:tamiyama_komeko"
   ],
@@ -17,6 +17,13 @@
     {
       "level": 2,
       "support": "umapyoi:guts_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:easter_egg_tamiyama"
+      }
     }
   ]
 }

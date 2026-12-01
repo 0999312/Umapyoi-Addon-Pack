@@ -1,0 +1,29 @@
+{
+  "type": "group",
+  "max_damage": 5,
+  "ranking": "easter_egg",
+  "supporters": [
+    "umapyoi_addon:miku_master"
+  ],
+  "supports": [
+    {
+      "level": 4,
+      "support": "umapyoi:guts_support"
+    },
+    {
+      "level": 2,
+      "support": "umapyoi:speed_support"
+    },
+    {
+      "level": 2,
+      "support": "umapyoi:wisdom_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi:divine_speed"
+      }
+    }
+  ]
+}

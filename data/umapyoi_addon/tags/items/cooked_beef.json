@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:cooked_beef",
+    "#forge:cooked_beef",
+    "#c:foods/cooked_meats/cooked_beef"
+  ]
+}

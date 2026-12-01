@@ -17,6 +17,13 @@
     {
       "level": 2,
       "support": "umapyoi:guts_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:ssr_slow_dancer"
+      }
     }
   ]
 }

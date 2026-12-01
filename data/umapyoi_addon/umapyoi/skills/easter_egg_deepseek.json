@@ -1,0 +1,24 @@
+{
+    "type": "hinder",
+    "action_point": 800,
+    "level": 1,
+    "required_wisdom": 8,
+    "actions": [
+        {
+            "type": "umapyoi:effect_to_ranged",
+            "effect": "minecraft:slowness",
+            "duration": 300,
+            "amplifier": 0,
+            "range": [10, 10, 10],
+            "predicate": "umapyoi_addon:not_player"
+        },
+        {
+            "type": "umapyoi:effect_to_ranged",
+            "effect": "minecraft:wither",
+            "duration": 80,
+            "amplifier": 0,
+            "range": [10, 10, 10],
+            "predicate": "umapyoi_addon:not_player"
+        }
+    ]
+}
