@@ -1,0 +1,26 @@
+{
+    "type": "heal",
+    "action_point": 600,
+    "level": 1,
+    "required_wisdom": 4,
+    "actions": [
+        {
+            "type": "umapyoi:effect_to_self",
+            "effect": "minecraft:regeneration",
+            "duration": 200,
+            "amplifier": 0
+        },
+        {
+            "type": "umapyoi:effect_to_self",
+            "effect": "minecraft:conduit_power",
+            "duration": 600,
+            "amplifier": 1
+        },
+        {
+            "type": "umapyoi:effect_to_self",
+            "effect": "minecraft:dolphins_grace",
+            "duration": 600,
+            "amplifier": 1
+        }
+    ]
+}

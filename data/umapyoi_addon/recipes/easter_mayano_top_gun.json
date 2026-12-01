@@ -1,0 +1,15 @@
+{
+    "type": "umapyoi:shapeless_card",
+    "category": "misc",
+    "ingredients": [
+        {
+            "type": "umapyoi:support_card",
+            "request": {
+            }
+        },
+        {
+            "item": "minecraft:leather_boots"
+        }
+    ],
+    "card": "umapyoi_addon:easter_mayano_top_gun"
+}

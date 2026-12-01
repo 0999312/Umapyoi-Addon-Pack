@@ -1,0 +1,21 @@
+{
+    "type": "umapyoi:shapeless_card",
+    "category": "misc",
+    "ingredients": [
+        {
+            "type": "umapyoi:support_card",
+            "request": {
+                "ranking": ["ssr"]
+            }
+        },
+        [
+            {
+                "tag": "umapyoi_addon:beef"
+            },
+            {
+                "tag": "umapyoi_addon:bones"
+            }
+        ]
+    ],
+    "card": "umapyoi_addon:easter_miku_master"
+}

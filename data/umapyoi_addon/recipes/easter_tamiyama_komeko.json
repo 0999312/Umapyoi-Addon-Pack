@@ -1,0 +1,16 @@
+{
+    "type": "umapyoi:shapeless_card",
+    "category": "misc",
+    "ingredients": [
+        {
+            "item": "minecraft:diamond_pickaxe"
+        },
+        {
+            "type": "umapyoi:support_card",
+            "request": {
+                "ranking": ["ssr"]
+            }
+        }
+    ],
+    "card": "umapyoi_addon:easter_tamiyama_komeko"
+}

@@ -17,6 +17,13 @@
     {
       "level": 1,
       "support": "umapyoi:wisdom_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi:steel_will"
+      }
     }
   ]
 }

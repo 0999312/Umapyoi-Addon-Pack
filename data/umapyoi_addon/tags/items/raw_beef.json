@@ -3,6 +3,7 @@
   "values": [
     "minecraft:beef",
     "#forge:raw_beef",
-    "#c:foods/raw_beef"
+    "#c:foods/raw_beef",
+    "#c:foods/raw_meats/raw_beef"
   ]
 }

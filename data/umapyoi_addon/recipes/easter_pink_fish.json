@@ -1,0 +1,19 @@
+{
+    "type": "umapyoi:shapeless_card",
+    "category": "misc",
+    "ingredients": [
+        {
+            "type": "umapyoi:support_card",
+            "request": {
+                "ranking": ["ssr"]
+            }
+        },
+        {
+            "item": "minecraft:heart_of_the_sea"
+        },
+        {
+            "item": "minecraft:tropical_fish"
+        }
+    ],
+    "card": "umapyoi_addon:easter_pink_fish"
+}

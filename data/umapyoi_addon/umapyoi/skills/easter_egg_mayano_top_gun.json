@@ -1,0 +1,16 @@
+{
+    "type": "hinder",
+    "action_point": 1000,
+    "level": 1,
+    "required_wisdom": 6,
+    "actions": [
+        {
+            "type": "umapyoi:effect_to_ranged",
+            "effect": "minecraft:weakness",
+            "duration": 200,
+            "amplifier": 1,
+            "range": [10, 10, 10],
+            "predicate": "umapyoi_addon:not_player"
+        }
+    ]
+}

@@ -17,6 +17,13 @@
     {
       "level": 2,
       "support": "umapyoi:stamina_support"
+    },
+    {
+      "level": 1,
+      "support": "umapyoi:skill_support",
+      "tag": {
+        "skill": "umapyoi_addon:easter_egg_deepseek"
+      }
     }
   ]
 }

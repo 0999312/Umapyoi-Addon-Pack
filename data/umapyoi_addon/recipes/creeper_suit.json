@@ -9,7 +9,13 @@
       "tag": "umapyoi_addon:gunpowders"
     },
     {
-      "item": "umapyoi:uma_costume"
+      "type": "umapyoi:cosmetic",
+      "item": "umapyoi:uma_costume",
+      "request": {
+        "allows": [
+          "umapyoi:common_costume"
+        ]
+      }
     }
   ],
   "cosmetic": "umapyoi_addon:creeper_suit"

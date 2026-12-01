@@ -3,7 +3,9 @@
     "category": "misc",
     "ingredients": [
         {
-            "item": "umapyoi:support_card"
+            "type": "umapyoi:support_card",
+            "request": {
+            }
         },
         {
             "tag": "minecraft:fishes"

@@ -9,7 +9,13 @@
       "tag": "minecraft:wool"
     },
     {
-      "item": "umapyoi:uma_costume"
+      "type": "umapyoi:cosmetic",
+      "item": "umapyoi:uma_costume",
+      "request": {
+        "allows": [
+          "umapyoi:common_costume"
+        ]
+      }
     },
     {
       "item": "umapyoi:jewel"

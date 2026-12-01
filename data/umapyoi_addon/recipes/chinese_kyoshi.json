@@ -19,6 +19,15 @@
     },
     {
       "item": "umapyoi:jewel"
+    },
+    {
+      "type": "umapyoi:cosmetic",
+      "item": "umapyoi:uma_costume",
+      "request": {
+        "allows": [
+          "umapyoi:common_costume"
+        ]
+      }
     }
   ],
   "cosmetic": "umapyoi_addon:chinese_kyoshi"
